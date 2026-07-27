@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pino&amp;Farina — Padaria e Pizzaria Artesanal</title>
+  <meta name="description" content="Pães de fermentação natural e pizzas napoletanas em forno de pedra. Eventos, treinamentos e pedidos sob encomenda." />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ================= LOADING SCREEN ================= -->
+  <div class="loading-screen" data-loading-screen>
+    <span class="loading-screen__logo">Pino&amp;Farina</span>
+    <div class="loading-screen__bar"></div>
+  </div>
+
+  <!-- ================= HEADER ================= -->
+  <header class="header" data-header>
+    <div class="container header__inner">
+      <a href="#home" class="logo">Pino<span>&amp;</span>Farina</a>
+
+      <nav class="nav" data-nav>
+        <ul class="nav__lista">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#paes">Pães</a></li>
+          <li><a href="#pizzas">Pizzas</a></li>
+          <li><a href="#eventos">Eventos</a></li>
+          <li><a href="#treinamentos">Treinamentos</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+
+      <div class="header__acoes">
+        <button type="button" class="cart-toggle" data-cart-open aria-label="Abrir carrinho">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M3 4h2l2.4 12.4a2 2 0 002 1.6h8.4a2 2 0 002-1.6L21 8H6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="10" cy="21" r="1.4" fill="currentColor"/><circle cx="17" cy="21" r="1.4" fill="currentColor"/></svg>
+          <span class="cart-badge" data-cart-badge>0</span>
+        </button>
+        <button type="button" class="menu-toggle" data-menu-toggle aria-label="Abrir menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ================= HOME / HERO ================= -->
+    <section class="hero" id="home">
+      <span data-header-sentinel style="position:absolute; top:0; height:1px;"></span>
+      <div class="hero__media">
+        <!-- PLACEHOLDER: substituir por foto real de pizza saindo do forno a lenha (1920x1080+) -->
+        <img src="https://placehold.co/1920x1080/1c1815/ebdfc9?text=Pino%26Farina+%E2%80%94+Foto+da+Pizza+Aqui" alt="Pizza artesanal saindo do forno a lenha" />
+      </div>
+      <div class="container hero__content">
+        <span class="eyebrow hero__eyebrow">Forno a lenha desde sempre</span>
+        <h1>Fogo, tempo <br /><em>e farinha.</em></h1>
+        <p>Pães de fermentação natural e pizzas napoletanas, feitos como manda a tradição italiana — devagar, do jeito certo.</p>
+        <div class="hero__acoes">
+          <button type="button" class="btn btn--primario" data-cart-open>Fazer Pedido</button>
+          <a href="#pizzas" class="btn btn--secundario">Ver Cardápio</a>
+          <a href="#" class="btn btn--whatsapp" data-whatsapp-link target="_blank" rel="noopener">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.1-.1.2-.3.3-.4.1-.2 0-.4 0-.5C10 9 9.5 7.7 9.3 7.2c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s1 2.6 1.1 2.7c.1.2 2 3 4.7 4.2.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.5-.1 1.7-.7 1.9-1.3.2-.6.2-1.2.2-1.3-.1-.1-.3-.2-.6-.3z"/><path d="M12 2C6.5 2 2 6.5 2 12c0 1.9.5 3.7 1.5 5.3L2 22l4.8-1.5c1.5.8 3.3 1.3 5.2 1.3 5.5 0 10-4.5 10-10S17.5 2 12 2zm0 18.2c-1.7 0-3.3-.5-4.7-1.3l-.3-.2-3 .9.9-2.9-.2-.3C3.8 15 3.3 13.5 3.3 12c0-4.8 3.9-8.7 8.7-8.7s8.7 3.9 8.7 8.7-3.9 8.7-8.7 8.7z"/></svg>
+            WhatsApp
+          </a>
+        </div>
+      </div>
+      <div class="hero__scroll-hint"><span></span> Role para explorar</div>
+    </section>
+
+    <div class="torn-edge torn-edge--to-farinha"><svg viewBox="0 0 1200 40" preserveAspectRatio="none"><path d="M0,40 L0,18 Q20,2 40,16 T80,14 T120,18 T160,10 T200,20 T240,12 T280,18 T320,8 T360,16 T400,20 T440,10 T480,18 T520,14 T560,20 T600,8 T640,16 T680,12 T720,18 T760,10 T800,20 T840,14 T880,18 T920,8 T960,16 T1000,20 T1040,12 T1080,18 T1120,10 T1160,16 T1200,14 L1200,40 Z"></path></svg></div>
+
+    <!-- ================= PÃES ================= -->
+    <section class="section" id="paes">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Da fermentação à mesa</span>
+          <h2>Pães artesanais</h2>
+          <p>Levains de longa fermentação, farinhas selecionadas e o cheiro de forno de pedra que só a panificação de verdade tem.</p>
+        </div>
+        <div class="products-grid" data-product-list="paes"></div>
+      </div>
+    </section>
+
+    <!-- ================= PIZZAS ================= -->
+    <section class="section section--crosta" id="pizzas">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Napoletana, no ponto</span>
+          <h2>Pizzas de forno a lenha</h2>
+          <p>Massa de alta hidratação, 48h de fermentação e ingredientes selecionados — a nossa versão da pizza como ela nasceu.</p>
+        </div>
+        <div class="products-grid" data-product-list="pizzas"></div>
+      </div>
+    </section>
+
+    <div class="torn-edge torn-edge--to-char"><svg viewBox="0 0 1200 40" preserveAspectRatio="none"><path d="M0,40 L0,18 Q20,2 40,16 T80,14 T120,18 T160,10 T200,20 T240,12 T280,18 T320,8 T360,16 T400,20 T440,10 T480,18 T520,14 T560,20 T600,8 T640,16 T680,12 T720,18 T760,10 T800,20 T840,14 T880,18 T920,8 T960,16 T1000,20 T1040,12 T1080,18 T1120,10 T1160,16 T1200,14 L1200,40 Z"></path></svg></div>
+
+    <!-- ================= EVENTOS ================= -->
+    <section class="section section--char" id="eventos">
+      <div class="container eventos-layout">
+        <div class="eventos-texto reveal">
+          <span class="eyebrow">Sob medida</span>
+          <h2>Eventos com a nossa cozinha</h2>
+          <p>Levamos o forno de pedra, os pães e as pizzas para o seu evento — casamentos, corporativos ou celebrações íntimas.</p>
+          <ul class="eventos-lista-beneficios">
+            <li>Estação de pizza ao vivo, feita na hora</li>
+            <li>Mesa de pães e frios artesanais</li>
+            <li>Cardápio personalizado por ocasião</li>
+            <li>Equipe própria de atendimento</li>
+          </ul>
+          <button type="button" class="btn btn--primario" data-action="fazer-orcamento">Fazer Orçamento</button>
+        </div>
+        <div class="eventos-galeria reveal" data-eventos-galeria></div>
+      </div>
+    </section>
+
+    <!-- ================= TREINAMENTOS ================= -->
+    <section class="section" id="treinamentos">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Aprenda com quem faz</span>
+          <h2>Treinamentos e cursos</h2>
+          <p>Turmas pequenas, mão na massa (literalmente) e as técnicas que usamos todos os dias na padaria.</p>
+        </div>
+        <div class="cursos-grid" data-treinamentos-lista></div>
+      </div>
+    </section>
+
+    <div class="torn-edge torn-edge--to-crosta"><svg viewBox="0 0 1200 40" preserveAspectRatio="none"><path d="M0,40 L0,18 Q20,2 40,16 T80,14 T120,18 T160,10 T200,20 T240,12 T280,18 T320,8 T360,16 T400,20 T440,10 T480,18 T520,14 T560,20 T600,8 T640,16 T680,12 T720,18 T760,10 T800,20 T840,14 T880,18 T920,8 T960,16 T1000,20 T1040,12 T1080,18 T1120,10 T1160,16 T1200,14 L1200,40 Z"></path></svg></div>
+
+    <!-- ================= CONTATO ================= -->
+    <section class="section section--crosta" id="contato">
+      <div class="container contato-layout">
+        <div class="contato-mapa reveal" data-mapa>
+          <!-- PLACEHOLDER: substituir por Google Maps embed real (ver CONFIG.endereco.mapaEmbedUrl) -->
+          Mapa — inserir embed do Google Maps aqui
+        </div>
+        <div class="contato-info reveal">
+          <span class="eyebrow">Fale com a gente</span>
+          <h2 style="margin-top:0.6em; margin-bottom:1.4em;">Contato</h2>
+          <dl>
+            <div>
+              <dt>Endereço</dt>
+              <dd>Rua Exemplo, 123 — Bairro<br />São Paulo - SP</dd>
+            </div>
+            <div>
+              <dt>Horário de funcionamento</dt>
+              <dd>
+                <ul class="horario-lista">
+                  <li><span>Terça a Sexta</span><span>08h às 22h</span></li>
+                  <li><span>Sábado</span><span>08h às 23h</span></li>
+                  <li><span>Domingo</span><span>08h às 14h</span></li>
+                  <li><span>Segunda</span><span>Fechado</span></li>
+                </ul>
+              </dd>
+            </div>
+            <div>
+              <dt>Redes</dt>
+              <dd style="display:flex; gap:0.9rem; margin-top:0.6rem;">
+                <a href="#" class="btn btn--whatsapp" data-whatsapp-link target="_blank" rel="noopener">WhatsApp</a>
+                <a href="#" class="btn btn--outline" data-instagram-link target="_blank" rel="noopener">Instagram</a>
+              </dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span>&copy; <span data-ano-atual></span> Pino&amp;Farina. Todos os direitos reservados.</span>
+      <div class="footer__social">
+        <a href="#" data-whatsapp-link target="_blank" rel="noopener">WhatsApp</a>
+        <a href="#" data-instagram-link target="_blank" rel="noopener">Instagram</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================= BOTÕES FLUTUANTES ================= -->
+  <a href="#" class="whatsapp-float" data-whatsapp-link target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.1-.1.2-.3.3-.4.1-.2 0-.4 0-.5C10 9 9.5 7.7 9.3 7.2c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s1 2.6 1.1 2.7c.1.2 2 3 4.7 4.2.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.5-.1 1.7-.7 1.9-1.3.2-.6.2-1.2.2-1.3-.1-.1-.3-.2-.6-.3z"/><path d="M12 2C6.5 2 2 6.5 2 12c0 1.9.5 3.7 1.5 5.3L2 22l4.8-1.5c1.5.8 3.3 1.3 5.2 1.3 5.5 0 10-4.5 10-10S17.5 2 12 2zm0 18.2c-1.7 0-3.3-.5-4.7-1.3l-.3-.2-3 .9.9-2.9-.2-.3C3.8 15 3.3 13.5 3.3 12c0-4.8 3.9-8.7 8.7-8.7s8.7 3.9 8.7 8.7-3.9 8.7-8.7 8.7z"/></svg>
+  </a>
+  <button type="button" class="back-to-top" data-back-to-top aria-label="Voltar ao topo">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 19V5M5 12l7-7 7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+
+  <!-- ================= CARRINHO LATERAL ================= -->
+  <div class="cart-overlay" data-cart-overlay></div>
+  <aside class="cart-panel" data-cart-panel aria-label="Carrinho de compras">
+    <div class="cart-panel__header">
+      <h3>Seu pedido</h3>
+      <button type="button" class="cart-panel__fechar" data-cart-close aria-label="Fechar carrinho">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M6 6L18 18M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+    <ul class="cart-list" data-cart-list></ul>
+    <p class="cart-empty" data-cart-empty>Seu carrinho está vazio. Que tal adicionar um pão fresquinho?</p>
+    <div class="cart-panel__footer">
+      <div class="cart-linha-total">
+        <span>Subtotal</span>
+        <span data-cart-subtotal>R$ 0,00</span>
+      </div>
+      <div class="cart-linha-total cart-linha-total--final">
+        <span>Total</span>
+        <span data-cart-total>R$ 0,00</span>
+      </div>
+      <button type="button" class="btn btn--primario btn--full" data-cart-finalizar disabled>Finalizar Pedido</button>
+    </div>
+  </aside>
+
+  <!-- ================= MODAL GENÉRICO ================= -->
+  <div class="modal-overlay" data-modal-overlay hidden>
+    <div data-modal-container></div>
+  </div>
+
+  <!-- ================= SCRIPTS ================= -->
+  <script type="module" src="js/script.js"></script>
+</body>
+</html>
